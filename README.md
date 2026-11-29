@@ -56,6 +56,7 @@ Every app here installs with `everyapp install` and its GitHub URL. [Install an 
 | App | What it does | You'll need |
 | --- | --- | --- |
 | [log](https://github.com/matthewdonsemail-lab/log-everyapp) | An inbox of your X, Discord, Slack and Instagram messages, fed by your local log install, with agent tools to read chats and draft replies. | A local log install |
+| [Fleet Console](https://github.com/Snak3l3tt3tr/fleet-console) | A demo fleet dashboard with live status, a map, events and service tasks, using invented data only. | Nothing |
 
 ## Set up a Gateway
 
