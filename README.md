@@ -56,6 +56,7 @@ Every app here installs with `everyapp install` and its GitHub URL. [Install an 
 | App | What it does | You'll need |
 | --- | --- | --- |
 | [log](https://github.com/matthewdonsemail-lab/log-everyapp) | An inbox of your X, Discord, Slack and Instagram messages, fed by your local log install, with agent tools to read chats and draft replies. | A local log install |
+| [OpenAudience](https://github.com/wkocjan/open-audience) | Tracks followers, posts and engagement of your brand and its competitors on X, Instagram, TikTok, YouTube, Facebook and LinkedIn. | A treg token |
 
 ## Set up a Gateway
 
